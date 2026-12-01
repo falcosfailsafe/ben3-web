@@ -1,0 +1,12 @@
+# Versions the published models were built with (Python 3.12).
+# CPU-only torch: pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+torch==2.15.0
+# transformers 5.x renames the DINOv3 state-dict keys and the checkpoint no longer loads.
+transformers==4.57.6
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxslim==0.1.99
+onnxconverter-common==1.16.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+numpy==2.5.5

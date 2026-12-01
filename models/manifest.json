@@ -1,0 +1,107 @@
+{
+  "sizes": [
+    1024,
+    768,
+    512
+  ],
+  "variants": {
+    "fp16w": {
+      "bin": "ben3_fp16w.bin",
+      "bytes": 217346048,
+      "sha256": "43037621586b949d9bed67b8895ff21260328507f3aab5892a749f50990f0356",
+      "chunks": [
+        {
+          "file": "ben3_fp16w.bin.000",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16w.bin.001",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16w.bin.002",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16w.bin.003",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16w.bin.004",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16w.bin.005",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16w.bin.006",
+          "bytes": 16019456
+        }
+      ],
+      "graphs": {
+        "1024": {
+          "file": "ben3_1024_fp16w.onnx",
+          "bytes": 608841
+        },
+        "768": {
+          "file": "ben3_768_fp16w.onnx",
+          "bytes": 608821
+        },
+        "512": {
+          "file": "ben3_512_fp16w.onnx",
+          "bytes": 608821
+        }
+      }
+    },
+    "fp16": {
+      "bin": "ben3_fp16.bin",
+      "bytes": 217346048,
+      "sha256": "c70ad77e03691caffd045e3fa7502285f0bdd8725d1d16979f851d429f1cab1a",
+      "chunks": [
+        {
+          "file": "ben3_fp16.bin.000",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16.bin.001",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16.bin.002",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16.bin.003",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16.bin.004",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16.bin.005",
+          "bytes": 33554432
+        },
+        {
+          "file": "ben3_fp16.bin.006",
+          "bytes": 16019456
+        }
+      ],
+      "graphs": {
+        "1024": {
+          "file": "ben3_1024_fp16.onnx",
+          "bytes": 430746
+        },
+        "768": {
+          "file": "ben3_768_fp16.onnx",
+          "bytes": 430722
+        },
+        "512": {
+          "file": "ben3_512_fp16.onnx",
+          "bytes": 430722
+        }
+      }
+    }
+  }
+}
